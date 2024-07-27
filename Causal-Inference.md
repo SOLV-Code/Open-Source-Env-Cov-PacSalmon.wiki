@@ -18,7 +18,17 @@ These concepts and the statistical pitfalls associated with them apply to all an
 
 ### Directed Acyclic Graphs (DAGs)
 
-DAGs are a diagram tool
+DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on pathways and directions, setting aside specific relationships for subsequent step in the analysis. 
+
+DAGs have two basic components:
+
+* *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. For salmon models, these include spawner abundance,
+
+
+
+Published examples of DAGs for salmon models include:
+
+* Figure 7 in [Oliveira et al. (2021)](https://www.researchgate.net/publication/353333437_Factors_associated_with_baseline_mortality_in_Norwegian_Atlantic_salmon_farming), which looked at factors affecting baseline mortality in Norwegian Atlantic salmon farming.
 
 
 
