@@ -1,5 +1,3 @@
-# Causal Inference
-
 ## Key Concepts
 
 TBI
