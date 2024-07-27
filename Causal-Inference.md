@@ -10,7 +10,7 @@ This wiki page provides a high-level introduction to key concepts and tools, wit
 These concepts and the statistical pitfalls associated with them apply to all analyses. However, they are especially important when we are exploring potential environmental covariates that interact with each other and with salmon at different scales of space and time, and through poorly understood pathways.
 
 * *Science Before Statistics*: Need to carefully think through causal relationships and potential confounding factors before zooming in on specific statistical analyses of the particular data sets you have available. The first step is to build a detailed causal model at a conceptual level. With that clear picture of what you currently think about the mechanisms you then design the appropriate data collection and statistical analyses. 
-
+* what else do we highlight here?
 
 
 ## Conceptual/Scoping Tools
@@ -22,17 +22,18 @@ DAGs are a diagram tool for mapping how variables affect each other. DAGs focus 
 
 DAGs have two basic components:
 
-* *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. For salmon models, these include spawner abundance
+* *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. Unobserved variables are shown with dashed lines (i.e., confounding variables in the background that we don't have a good handle on).
 * *Arrows*: These show the causal direction.
 
-[This presentation](https://www.youtube.com/watch?v=KNPYUVmY3NM) identifies 3 key types pathways between variables:
+[This presentation](https://www.youtube.com/watch?v=KNPYUVmY3NM) identifies 3 key types of pathways between variables:
 
-* *Forks*: One variable affects several other variables
 * *Pipes*: One variable affects another, which in turn affects a third variable
 * *Colliders*: One variable is affected by several other variables.
+* *Forks*: One variable affects several other variables
 
+Very simple illustrations of these pathways in a salmon context are:
 
-
+![Screen Shot 07-27-24 at 02 26 PM](https://github.com/user-attachments/assets/9f2a78e3-7b6f-4509-a88a-a9249d400b19)
 
 
 
