@@ -33,7 +33,7 @@ DAGs have two basic components:
 
 Very simple illustrations of these pathways in a salmon context are:
 
-<img src="https://github.com/user-attachments/assets/9f2a78e3-7b6f-4509-a88a-a9249d400b19" width="300" height="790">
+<img src="https://github.com/user-attachments/assets/9f2a78e3-7b6f-4509-a88a-a9249d400b19" width="300">
 
 
 ![Screen Shot 07-27-24 at 02 26 PM](https://github.com/user-attachments/assets/9f2a78e3-7b6f-4509-a88a-a9249d400b19)
