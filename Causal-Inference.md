@@ -28,7 +28,10 @@ DAGs have two basic components:
 
 Published examples of DAGs for salmon models include:
 
-* Figure 7 in [Oliveira et al. (2021)](https://www.researchgate.net/publication/353333437_Factors_associated_with_baseline_mortality_in_Norwegian_Atlantic_salmon_farming), which looked at factors affecting baseline mortality in Norwegian Atlantic salmon farming.
+* Figure 7 in [Oliveira et al. (2021)](https://www.researchgate.net/publication/353333437_Factors_associated_with_baseline_mortality_in_Norwegian_Atlantic_salmon_farming), which looked at factors affecting baseline mortality in Norwegian Atlantic salmon farming. A notable feature of this DAG is the clear distinction between observed and unobserved factors.
+* Figure 2 in [Pihlajamäki et al. (2020)](https://onlinelibrary.wiley.com/doi/full/10.1111/faf.12461), which looked at long-term changes in Baltic herring and salmon fisheries. Note that this paper calls it an *influence diagram* and uses some different graphical conventions, but the basic concepts and purpose are the same. In this case, the diagram is also the basis for a type of quantitative model called a *Bayesian Belief Network* (BNN).  This influence diagram has some key difference from the DAG in Oliveira et al. (2021): (1) it distinguishes between driving forces, decisions, and outcomes; (2) it does not include unobserved factors.
+
+
 
 
 
