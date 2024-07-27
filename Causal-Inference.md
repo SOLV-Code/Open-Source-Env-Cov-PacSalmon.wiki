@@ -22,7 +22,21 @@ DAGs are a diagram tool for mapping how variables affect each other. DAGs focus 
 
 DAGs have two basic components:
 
-* *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. For salmon models, these include spawner abundance,
+* *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. For salmon models, these include spawner abundance
+* *Arrows*: These show the causal direction.
+
+[This presentation](https://www.youtube.com/watch?v=KNPYUVmY3NM) identifies 3 key types pathways between variables:
+
+* *Forks*: One variable affects several other variables
+* *Pipes*: One variable affects another, which in turn affects a third variable
+* *Colliders*: One variable is affected by several other variables.
+
+
+
+
+
+
+
 
 
 
