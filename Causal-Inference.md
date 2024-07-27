@@ -3,7 +3,7 @@ This wiki page provides a high-level introduction to key concepts and tools, wit
 * [Science Before Statistics: Causal Inference](https://www.youtube.com/watch?v=KNPYUVmY3NM) (3 hr workshop)
 * [Statistical Rethinking 2023 Lecture Series](https://www.youtube.com/watch?v=FdnMWdICdRs&list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus) (20 lectures of 1-2 hours each)
 
-
+*Note: there are several alternative terminologies around these concepts and methods. For this wiki entry generally stick with the terms used in these presentations, but point out alternatives where needed to make sense of a referenced materials (e.g., DAGs vs. Bayesian Networks).*
 
 ## Key Concepts
 
@@ -13,11 +13,16 @@ These concepts and the statistical pitfalls associated with them apply to all an
 
 
 
-## Tools
+## Conceptual/Scoping Tools
 
 
 ### Directed Acyclic Graphs (DAGs)
 
+DAGs are a diagram tool
 
 
+
+## Statistical Tools
+
+*What's a good structure for this section?*
 
