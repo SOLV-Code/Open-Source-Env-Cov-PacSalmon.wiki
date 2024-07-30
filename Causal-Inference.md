@@ -15,15 +15,19 @@ These concepts and the statistical pitfalls associated with them apply to all an
 
 ## Conceptual/Scoping Tools
 
-
 ### Directed Acyclic Graphs (DAGs)
 
-DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on pathways and directions, setting aside specific relationships for subsequent step in the analysis. 
+DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on major pathways and directions, setting aside specific relationships for subsequent step in the analysis. 
 
 DAGs have two basic components:
 
 * *Variables* (a.k.a nodes, vertices): These are quantities for which we have data, or could theoretically get data. Unobserved variables are shown with dashed lines (i.e., confounding variables in the background that we don't have a good handle on).
 * *Arrows*: These show the causal direction.
+
+Important features of DAGs include :
+
+* *Think about the parts and the whole*: Developing a DAG allows you to systematically work through individual components of a complex system, while keeping the components in their overall context.
+* *DAGs grow with you*: Initial work focuses on key drivers and the *direction* of effects, based on basic understanding from previous work. Even a high-level DAG capturing only a few key variables and arrows can help you identify likely statistical pitfalls in the data from a system you are trying to understand. Depending on the situation, that may be the end point, or just the beginning. If you dig deeper, the DAG grows to include more detailed components and you start to compile information about potential functional relationships and associated distributions for each arrow in the DAG, and eventually you have the blueprint for a very detailed quantitative model.
 
 [This presentation](https://www.youtube.com/watch?v=KNPYUVmY3NM) identifies 3 key types of pathways between variables:
 
@@ -35,18 +39,31 @@ Very simple illustrations of these pathways in a salmon context are:
 
 <img src="https://github.com/user-attachments/assets/9f2a78e3-7b6f-4509-a88a-a9249d400b19" width="450">
 
+These pathways have important implications for the data you are dealing with:
+
+* Forks and pipes generate similar looking data sets and are difficult to distinguish using statistical models alone
+* Colliders result in very different behavior of the data set, and create different analytical challenges
+
+
+### Worked Example
+
+* Basic DAG (analysis of fundamental statistical pitfalls, "reversal" example)
+* Refined DAG
+* Models with adjustment sets determined based on the DAG
+* "Full luxury Bayesian models" that model the entire DAG using joint likelihoods and then use posterior simulations to get the causal estimates. 
 
 
 
 
-Published examples of DAGs for salmon models include:
+
+### Published Examples of DAGs - Salmon
 
 * Figure 7 in [Oliveira et al. (2021)](https://www.researchgate.net/publication/353333437_Factors_associated_with_baseline_mortality_in_Norwegian_Atlantic_salmon_farming), which looked at factors affecting baseline mortality in Norwegian Atlantic salmon farming. A notable feature of this DAG is the clear distinction between observed and unobserved factors.
 * Figure 2 in [Pihlajamäki et al. (2020)](https://onlinelibrary.wiley.com/doi/full/10.1111/faf.12461), which looked at long-term changes in Baltic herring and salmon fisheries. Note that this paper calls it an *influence diagram* and uses some different graphical conventions, but the basic concepts and purpose are the same. In this case, the diagram is also the basis for a type of quantitative model called a *Bayesian Belief Network* (BNN).  This influence diagram has some key difference from the DAG in Oliveira et al. (2021): (1) it distinguishes between driving forces, decisions, and outcomes; (2) it does not include unobserved factors.
 
+### Published Examples of DAGs - Other Fish/Fisheries
 
-
-
+*TBI*
 
 ## Statistical Tools
 
