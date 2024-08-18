@@ -11,7 +11,7 @@ This wiki page provides a high-level introduction to key concepts and tools, wit
 These concepts and the statistical pitfalls associated with them apply to all analyses. However, they are especially important when we are exploring potential environmental covariates that interact with each other and with salmon at different scales of space and time, and through poorly understood pathways.
 
 * *Science Before Statistics*: Need to carefully think through causal relationships and potential confounding factors before zooming in on specific statistical analyses of the particular data sets you have available. The first step is to build a detailed causal model, focused on the *direction* of effects at a conceptual level. With that clear picture to start from, you can then think more about the mechanisms, and only then do you design the appropriate data collection and statistical analyses. 
-* what else do we highlight here?
+* *what else do we highlight here?*
 
 
 ## Directed Acyclic Graphs (DAGs)
