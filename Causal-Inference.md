@@ -6,7 +6,7 @@ This wiki page provides a high-level introduction to key concepts and tools, wit
 *Note: there are several alternative terminologies around these concepts and methods. For this wiki entry we generally stick with the terms used in these presentations, but point out alternatives where needed to make sense of a referenced materials (e.g., DAGs vs. Bayesian Networks, types of pathways).*
 
 
-## Key Concepts
+## Fundamental Considerations
 
 These concepts and the statistical pitfalls associated with them apply to all analyses. However, they are especially important when we are exploring potential environmental covariates that interact with each other and with salmon at different scales of space and time, and through poorly understood pathways.
 
@@ -14,10 +14,9 @@ These concepts and the statistical pitfalls associated with them apply to all an
 * what else do we highlight here?
 
 
-## Conceptual/Scoping Tools
+## Directed Acyclic Graphs (DAGs)
 
-### Directed Acyclic Graphs (DAGs)
-
+### DAG Concepts
 DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on major pathways and directions, setting aside specific relationships for subsequent step in the analysis. 
 
 DAGs have two basic components:
@@ -29,6 +28,10 @@ Important features of DAGs include :
 
 * *Think about the parts and the whole*: Developing a DAG allows you to systematically work through individual components of a complex system, while keeping the components in their overall context.
 * *DAGs grow with you*: Initial work focuses on key drivers and the *direction* of effects, based on basic understanding from previous work. Even a high-level DAG capturing only a few key variables and arrows can help you identify likely statistical pitfalls in the data from a system you are trying to understand. Depending on the situation, that may be the end point, or just the beginning. If you dig deeper, the DAG grows to include more detailed components and you start to compile information about potential functional relationships and associated distributions for each arrow in the DAG, and eventually you have the blueprint for a very detailed quantitative model.
+
+
+
+### DAG Components
 
 [This presentation](https://www.youtube.com/watch?v=KNPYUVmY3NM) identifies 3 key types of pathways between variables:
 
@@ -66,7 +69,7 @@ These pathways have important implications for the data you are dealing with:
 * *ShinyDAG* is another browser-based graphical tool for building and analyzing DAGs. You can use the [online app](https://www.gerkelab.com/project/shinydag/) or [install from github](https://github.com/GerkeLab/ShinyDAG) and run it locally. The interface provide a lot of design flexibility to create publication-quality DAGs.
 
 
-### Worked Examples
+### Worked Examples of DAGs
 
 * Basic DAG (analysis of fundamental statistical pitfalls, "reversal" example)
 * Refined DAG
@@ -75,9 +78,4 @@ These pathways have important implications for the data you are dealing with:
 
 
 
-
-
-## Statistical Tools
-
-*What's a good structure for this section?*
 
