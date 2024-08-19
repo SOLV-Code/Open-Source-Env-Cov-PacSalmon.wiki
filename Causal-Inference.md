@@ -73,7 +73,7 @@ These pathways have important implications for the data you are dealing with:
 
 *Yukon River Chinook Run Reconstruction*
 
-Connors et al. 2022](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41117347.pdf) developed an integrated run reconstruction and spawner-recruit model for Yukon River Chinook salmon.  Their Figure 4 shows a schematic of the run reconstruction component, which almost follows the DAG conventions: 
+[Connors et al. 2022](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41117347.pdf) developed an integrated run reconstruction and spawner-recruit model for Yukon River Chinook salmon.  Their Figure 4 shows a schematic of the run reconstruction component, which almost follows the DAG conventions: 
 
 * Unobserved quantities (dashed boxes) are clearly distinguished from observed variables (solid boxes).  Unobserved quantities include total run entering the lower river, run passing the border, and spawner abundance in each surveyed tributary. Observed quantities include estimates from sonar lower river sonar,  estimates from border mark-recapture, and visual estimates from tributary overflights.
 * Some, but not all, of the arrows follow the direction of causal effect (e.g., run size determines passage estimate)
