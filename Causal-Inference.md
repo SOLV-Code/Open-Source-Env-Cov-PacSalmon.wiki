@@ -69,7 +69,21 @@ These pathways have important implications for the data you are dealing with:
 * *ShinyDAG* is another browser-based graphical tool for building and analyzing DAGs. You can use the [online app](https://www.gerkelab.com/project/shinydag/) or [install from github](https://github.com/GerkeLab/ShinyDAG) and run it locally. The interface provide a lot of design flexibility to create publication-quality DAGs.
 
 
-### Worked Examples of DAGs
+### Worked Examples of DAGs 
+
+*Yukon River Chinook Run Reconstruction*
+
+Connors et al. 2022](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41117347.pdf) developed an integrated run reconstruction and spawner-recruit model for Yukon River Chinook salmon.  Their Figure 4 shows a schematic of the run reconstruction component, which almost follows the DAG conventions: 
+
+* Unobserved quantities (dashed boxes) are clearly distinguished from observed variables (solid boxes).  Unobserved quantities include total run entering the lower river, run passing the border, and spawner abundance in each surveyed tributary. Observed quantities include estimates from sonar lower river sonar,  estimates from border mark-recapture, and visual estimates from tributary overflights.
+* Some, but not all, of the arrows follow the direction of causal effect (e.g., run size determines passage estimate)
+
+
+**build corresponding DAG in ggdag, then move to a stand-alone note**
+
+### Worked Example of Full Workflow
+
+*which example: SR fit with ONI, PDO?*
 
 * Basic DAG (analysis of fundamental statistical pitfalls, "reversal" example)
 * Refined DAG
