@@ -69,7 +69,12 @@ These pathways have important implications for the data you are dealing with:
 * *ShinyDAG* is another browser-based graphical tool for building and analyzing DAGs. You can use the [online app](https://www.gerkelab.com/project/shinydag/) or [install from github](https://github.com/GerkeLab/ShinyDAG) and run it locally. The interface provide a lot of design flexibility to create publication-quality DAGs.
 
 
-### Worked Examples of DAGs 
+### Worked Examples of DAGs - Run Reconstructions
+
+*Generic Example*
+
+**build in ggdag**
+
 
 *Yukon River Chinook Run Reconstruction*
 
@@ -79,11 +84,10 @@ These pathways have important implications for the data you are dealing with:
 * Some, but not all, of the arrows follow the direction of causal effect (e.g., run size determines passage estimate)
 
 
-**build corresponding DAG in ggdag, then move to a stand-alone note**
+**build corresponding DAG in ggdag**
 
-### Worked Example of Full Workflow
+### Worked Example of Full Workflow - Environmental Covariates in Spawner-Recruit Model
 
-*which example: SR fit with ONI, PDO?*
 
 * Basic DAG (analysis of fundamental statistical pitfalls, "reversal" example)
 * Refined DAG
