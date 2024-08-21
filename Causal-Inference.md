@@ -17,7 +17,7 @@ These concepts and the statistical pitfalls associated with them apply to all an
 ## Directed Acyclic Graphs (DAGs)
 
 ### DAG Concepts
-DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on major pathways and directions, setting aside specific relationships for subsequent step in the analysis. 
+DAGs are a diagram tool for mapping how variables affect each other. DAGs focus on major pathways and directions, setting aside specific relationships for subsequent steps in the analysis. 
 
 DAGs have two basic components:
 
