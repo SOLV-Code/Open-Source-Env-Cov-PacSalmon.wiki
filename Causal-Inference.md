@@ -27,8 +27,8 @@ DAGs have two basic components:
 Important features of DAGs include :
 
 * *Think about the parts and the whole*: Developing a DAG allows you to systematically work through individual components of a complex system, while keeping the components in their overall context.
+* *Help you choose variables to include in your model*: Adding more variables to a model doesn't automatically improve accuracy or precision. Given causal relationships among candidate variables, some added variables can actually introduce severe biases in your estimates. DAGs can help with distinguishing between "good controls" (improve estimates by accounting for a confounding effect) and "bad controls" (introduce bias due to interactions with the other variables). [Melreath presentation at 2:10:00](https://youtu.be/KNPYUVmY3NM?t=7813) has an overview, [Cinelli et al. (2022)](https://journals.sagepub.com/doi/full/10.1177/00491241221099552) works through a series of examples using DAGs.
 * *DAGs grow with you*: Initial work focuses on key drivers and the *direction* of effects, based on basic understanding from previous work. Even a high-level DAG capturing only a few key variables and arrows can help you identify likely statistical pitfalls in the data from a system you are trying to understand. Depending on the situation, that may be the end point, or just the beginning. If you dig deeper, the DAG grows to include more detailed components and you start to compile information about potential functional relationships and associated distributions for each arrow in the DAG, and eventually you have the blueprint for a very detailed quantitative model.
-
 
 
 ### DAG Components
