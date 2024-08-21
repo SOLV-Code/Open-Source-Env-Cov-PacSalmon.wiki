@@ -3,7 +3,7 @@ This wiki page provides a high-level introduction to key concepts and tools, wit
 * [Science Before Statistics: Causal Inference](https://www.youtube.com/watch?v=KNPYUVmY3NM) (3 hr workshop)
 * [Statistical Rethinking 2023 Lecture Series](https://www.youtube.com/watch?v=FdnMWdICdRs&list=PLDcUM9US4XdPz-KxHM4XHt7uUVGWWVSus) (20 lectures of 1-2 hours each)
 
-*Note: there are several alternative terminologies around these concepts and methods. For this wiki entry we generally stick with the terms used in these presentations, but point out alternatives where needed to make sense of a referenced materials (e.g., DAGs vs. Bayesian Networks, types of pathways).*
+*Note: there are several alternative terminologies around these concepts and methods. For this wiki entry we generally stick with the terms used in these presentations, but point out alternatives where needed to make sense of referenced materials (e.g., DAGs vs. Bayesian Networks, types of pathways).*
 
 
 ## Fundamental Considerations
