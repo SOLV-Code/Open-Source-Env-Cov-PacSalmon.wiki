@@ -71,7 +71,7 @@ These pathways have important implications for the data you are dealing with:
 
 ### Worked Examples of DAGs
 
-* Environmental Covariates in Spawner-Recruit Model: TBI
+* [Environmental Covariates in Spawner-Recruit Model](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/tree/main/NOTES/DAGs_WorkedExamples)
 * Run Reconstructions: TBI
 
 
