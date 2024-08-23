@@ -64,41 +64,14 @@ These pathways have important implications for the data you are dealing with:
 
 * The R package *ggdag* ([CRAN](https://cran.r-project.org/web/packages/ggdag/index.html),[github](https://r-causal.github.io/ggdag/)) helps you generate and analyze DAGs. The [Intro to DAGs vignette](https://cran.r-project.org/web/packages/ggdag/vignettes/intro-to-dags.html) for the package uses the same terminology as the [rmcelreath](https://github.com/rmcelreath) presentations linked above. *ggdag* is structured around specifying model forms similar to other R functions (e.g., ```dagify(y ~ x, x ~ a, a ~ y) %>% ggdag()```), so is very efficient for experienced R users, but adds the steep learning curve for R syntax if you just want to explore DAG concepts. Note that *ggdag* is built around the *DAGitty* package.
 
-* *DAGitty* is browser-based graphical tool for building and analyzing DAGs. There is an underlying R package ([CRAN](https://cran.r-project.org/web/packages/dagitty/index.html),[github](https://github.com/jtextor/dagitty)), but the focus is on conceptual explorations using the [online interface](https://www.dagitty.net/dags.html). (https://dagitty.net/learn/index.html). The [main page](https://dagitty.net/) has background information and updates. [Interactive tutorials and video tutorials](https://dagitty.net/) are also available.
+* *DAGitty* is browser-based graphical tool for building and analyzing DAGs. There is an underlying R package ([CRAN](https://cran.r-project.org/web/packages/dagitty/index.html),[github](https://github.com/jtextor/dagitty)), but the focus is on conceptual explorations using the [online interface](https://www.dagitty.net/dags.html). The [main page](https://dagitty.net/) has background information and updates. [Interactive tutorials and video tutorials](https://dagitty.net/learn/index.html) are also available. The [online interface](https://www.dagitty.net/dags.html) takes 
 
 * *ShinyDAG* is another browser-based graphical tool for building and analyzing DAGs. You can use the [online app](https://www.gerkelab.com/project/shinydag/) or [install from github](https://github.com/GerkeLab/ShinyDAG) and run it locally. The interface provide a lot of design flexibility to create publication-quality DAGs.
 
 
-### Worked Examples of DAGs - Environmental Covariates in Spawner-Recruit Model
+### Worked Examples of DAGs
 
-
-
-
-
-### Worked Examples of DAGs - Run Reconstructions
-
-*Generic Example*
-
-**build in ggdag**
-
-
-*Yukon River Chinook Run Reconstruction*
-
-[Connors et al. 2022](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41117347.pdf) developed an integrated run reconstruction and spawner-recruit model for Yukon River Chinook salmon.  Their Figure 4 shows a schematic of the run reconstruction component, which almost follows the DAG conventions: 
-
-* Unobserved quantities (dashed boxes) are clearly distinguished from observed variables (solid boxes).  Unobserved quantities include total run entering the lower river, run passing the border, and spawner abundance in each surveyed tributary. Observed quantities include estimates from sonar lower river sonar,  estimates from border mark-recapture, and visual estimates from tributary overflights.
-* Some, but not all, of the arrows follow the direction of causal effect (e.g., run size determines passage estimate)
-
-
-**build corresponding DAG in ggdag**
-
-
-### Worked Examples of full Workflow: From DAG sketches to Bayesian Model
-
-* Basic DAG (analysis of fundamental statistical pitfalls, "reversal" example)
-* Refined DAG
-* Models with adjustment sets determined based on the DAG
-* "Full luxury Bayesian models" that model the entire DAG using joint likelihoods and then use posterior simulations to get the causal estimates. 
-
+* Environmental Covariates in Spawner-Recruit Model: TBI
+* Run Reconstructions: TBI
 
 
