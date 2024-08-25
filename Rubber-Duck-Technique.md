@@ -11,7 +11,7 @@ TEXT
 
 TEXT
 
-## More Information
+## Links
 
 * [Wikipedia entry](https://en.wikipedia.org/wiki/Rubber_duck_debugging) summarizing the approach and its history.
 * [Discussion thread](https://www.reddit.com/r/learnprogramming/comments/11lfdkx/thoughts_on_rubber_ducky_debugging/) with programmers sharing their thoughts and alternative approaches (cats, relatives).
