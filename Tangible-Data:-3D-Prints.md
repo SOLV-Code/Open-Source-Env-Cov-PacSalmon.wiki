@@ -17,4 +17,4 @@
 
 ## Step 3: Send it to a 3D Printer
 
-![FigRs_3dprint1](https://github.com/user-attachments/assets/7eca14d9-8e27-4026-98bf-f56cd743afdb)
+![3dprints_cropped](https://github.com/user-attachments/assets/3be6fb3d-3831-4d39-b9e4-7f7d3689fa58)
