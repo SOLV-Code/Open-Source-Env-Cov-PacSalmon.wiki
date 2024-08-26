@@ -2,14 +2,30 @@
 
 
 
-## Step 1: Use R to create a surface object
+## Step 1: Use R to generate an *.stl file
+
+* Plot the time series of interest in R, exploring various options for smoothing and rescaling
+* Use the [ts2persp()](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert a single time series into a surface plot with a base to stand on.
+* Use the [](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert the plot into an *.stl file. *Note:* this function is modified from [this original version](http://drianwalker.com/r2stl.r), which has since evolved into a [CRAN package](https://cran.r-project.org/web/packages/r2stl/index.html).
 
 
+[This script](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/blob/main/CODE/5_Create_3D_Prints.R) loads the required functions and creates a few stl files. 
 
 ![PerspScreenshot](https://github.com/user-attachments/assets/fb9c3c98-4bdd-4143-8cac-dd101d5af35b)
 
 
-## Step 2: Use Blender to polish up the surface object
+## Step 2: Check and polish up the surface object
+
+
+* Check your stl file using an stl viewer (e.g. [ViewSTL](https://www.viewstl.com/)).
+
+* (Optional) Import the shapefile into [Blender](https://www.blender.org/) to polish up the design 
+(e.g. add text and hollow out the base to reduce the cost of the 3D print).  Note that Blender is extremely powerful and 
+has a very steep learning curve, but to do a little polishing of the 3D print you only need a few basic functions. 
+Start with their [First Steps Tutorial](https://www.blender.org/support/tutorials/) and the guide/cheatsheet below.
+* Send your object to a 3D  printing service (e.g. [Shapeways](https://www.shapeways.com/)).
+
+
 
 ![BlenderScreenshot](https://github.com/user-attachments/assets/1c4a4710-c344-4d5a-9450-f0ec7683fe22)
 
