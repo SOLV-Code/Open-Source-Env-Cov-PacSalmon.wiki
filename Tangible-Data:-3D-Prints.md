@@ -35,7 +35,7 @@ The modifications you need to make to your stl file will depend on the specific 
 
 * There are many online services for 3D printing (e.g., [CraftCloud](https://craftcloud3d.com/), [ProtoLabs](https://www.protolabs.com/), [Xometry](https://www.xometry.com/)). These have a wide variety of printing technology and materials to choose from. If you want prints with fine detail, you'll likely need one of the laser-based options these services provide. The downside is that these may have substantial turn-around time (weeks to months), which can add up when you are fixing a design by printing prototypes. Shipping charges and customs fees can also add up quickly when you are only doing a few prints at a time.
 
-* Local 3D print shops are starting to pop up in more locations. If there is one in your area, you can avoid the time-delay and costs of shipping, plus they'll provide much more help with fixing up your 3D objects. The downside is that selection of printing technology and materials will be more limited than the large online services. The prints below were done by [3DSmith in Vancouver](https://www.3dsmith.ca/).
+* Local 3D print shops are starting to pop up in more locations. If there is one in your area, you can avoid the time delay and costs of shipping, plus they'll provide much more help with fixing up your 3D objects. The downside is that selection of printing technology and materials will be more limited than the large online services. The prints below were done by [3DSmith in Vancouver](https://www.3dsmith.ca/).
 
 ![3dprints_cropped](https://github.com/user-attachments/assets/3be6fb3d-3831-4d39-b9e4-7f7d3689fa58)
 
