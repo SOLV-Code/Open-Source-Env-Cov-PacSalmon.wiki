@@ -3,7 +3,9 @@
 Even the most polished plots are still limited to page or screen. Interactive tools like Shiny Apps allow us to get closer to the data and look at it in different ways, but turning data series into tangible, physical objects can encourage even more active engagement. With the increasing accessibility of 3D printing this is becoming feasible on a small scale, and you can use R for the first step.
 
 
-## Step 1: Use R to generate an *.stl file
+## Step-By-Step Guide
+
+### Step 1: Use R to generate an *.stl file
 
 * Plot the time series of interest in R, exploring various options for smoothing and rescaling
 * Use the [ts2persp()](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert a single time series into a surface plot with a base to stand on.
@@ -15,7 +17,7 @@ Even the most polished plots are still limited to page or screen. Interactive to
 ![PerspScreenshot](https://github.com/user-attachments/assets/fb9c3c98-4bdd-4143-8cac-dd101d5af35b)
 
 
-## Step 2: Check and polish up the surface object
+### Step 2: Check and polish up the surface object
 
 * Check your stl file using an stl viewer: [ViewSTL](https://www.viewstl.com/) is browser-based and you can just drop in your file.). 
 * Import your stl into an stl editor to polish up the design. We use [Blender](https://www.blender.org/)Note that Blender is extremely powerful and 
@@ -33,7 +35,7 @@ Start with their [First Steps Tutorial](https://www.blender.org/support/tutorial
 
 
 
-## Step 3: Send it to a 3D Printer
+### Step 3: Send it to a 3D Printer
 
 ![3dprints_cropped](https://github.com/user-attachments/assets/3be6fb3d-3831-4d39-b9e4-7f7d3689fa58)
 
