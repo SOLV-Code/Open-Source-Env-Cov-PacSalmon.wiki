@@ -1,10 +1,10 @@
 ## Concept
 
-The *Rubber Duck Technique* is a problem solving trick used in software development: Try to explain your code problem out loud to the rubber duck, and along the way you can catch flaws in your logic. The underlying idea is to use some device that forces you to convert technical details into simple, natural language, which changes how you think about the problem. 
+The *Rubber Duck Technique* is a problem solving trick used in software development: Try to explain your code problem out loud to the rubber duck, and along the way you can catch flaws in your logic. The underlying idea is to use some device that forces you to convert technical details into simple, natural language, which changes how you think about the problem. For this technique to work, it doesn't matter whether you explain it to a rubber duck, or a cat, or just somebody who's not an expert in the same specialized field.
 
 ## Why is this relevant to environmental covariates for salmon models?
 
-The same technique can help us think through the thicket of potential covariates for salmon models. It is easy to get lost in the details of tracking down data, writing and debugging code, and producing polished summaries of the outputs. Explaining, out loud or in writing, the basic biological reasoning behind what you are trying to achieve by including the environmental covariates. For this technique to work, it doesn't matter whether you explain it to a rubber duck, or a cat, or just somebody who's not an expert in the same specialized field.
+The same technique can help us think through the thicket of potential covariates for salmon models. It is easy to get lost in the details of tracking down data, writing and debugging code, and producing polished summaries of the outputs. Along the way, it is important to periodically zoom out from these details and check the overall sequence of reasoning. An effective tool for forcing yourself to zoom out is to explain, out loud or in writing, the basic biological reasoning behind what you are trying to achieve by including the environmental covariates. 
 
 Try to use simple, natural language to answer questions like:
 
