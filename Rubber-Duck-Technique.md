@@ -4,7 +4,7 @@ The *Rubber Duck Technique* is a problem solving trick used in software developm
 
 ## Why is this relevant to environmental covariates for salmon models?
 
-The same technique can help us think through the thicket of potential covariates for salmon models. It is easy to get lost in the details of tracking down data, writing and debugging code, and producing polished summaries of the outputs. Along the way, it is important to periodically zoom out from these details and check the overall sequence of reasoning. An effective tool for forcing yourself to zoom out is to explain, out loud or in writing, the basic biological reasoning behind what you are trying to achieve by including the environmental covariates. 
+The same technique can help us think through the thicket of potential covariates for salmon models. It is easy to get lost in the details of tracking down data, writing and debugging code, and producing polished summaries of the outputs. Along the way, it is important to periodically zoom out from these details and check the overall sequence of reasoning. An effective tool for forcing yourself to zoom out is to explain, out loud or in writing, the basic biological and statistical reasoning behind what you are trying to achieve by including the environmental covariates. 
 
 Try to use simple, natural language to answer questions like:
 
