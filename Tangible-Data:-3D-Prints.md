@@ -18,12 +18,12 @@ Even the most polished plots are still limited to page or screen. Interactive to
 ## Step 2: Check and polish up the surface object
 
 * Check your stl file using an stl viewer: [ViewSTL](https://www.viewstl.com/) is browser-based and you can just drop in your file.). 
-
-
-
-* (Optional) Import the shapefile into [Blender](https://www.blender.org/) to polish up the design 
-(e.g. add text and hollow out the base to reduce the cost of the 3D print).  Note that Blender is extremely powerful and 
+* Import your stl into an stl editor to polish up the design. We use [Blender](https://www.blender.org/)Note that Blender is extremely powerful and 
 has a very steep learning curve, but to do a little polishing of the 3D print you only need a few basic functions. 
+
+
+
+(e.g. add text and hollow out the base to reduce the cost of the 3D print).  
 Start with their [First Steps Tutorial](https://www.blender.org/support/tutorials/) and the guide/cheatsheet below.
 * Send your object to a 3D  printing service (e.g. [Shapeways](https://www.shapeways.com/)).
 
