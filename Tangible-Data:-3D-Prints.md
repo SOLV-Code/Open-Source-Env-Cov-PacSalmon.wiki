@@ -9,7 +9,7 @@
 * Use the [](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert the surface plot into an *.stl file. *Note:* this function is modified from [this original version](http://drianwalker.com/r2stl.r), which has since evolved into a [CRAN package](https://cran.r-project.org/web/packages/r2stl/index.html).
 
 
-[This script](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/blob/main/CODE/5_Create_3D_Prints.R) loads the required functions and creates a few stl files. 
+[This script](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/blob/main/CODE/5_Create_3D_Prints.R) loads the required functions and creates a few stl files (PDO, ONI, NPGO). 
 
 ![PerspScreenshot](https://github.com/user-attachments/assets/fb9c3c98-4bdd-4143-8cac-dd101d5af35b)
 
