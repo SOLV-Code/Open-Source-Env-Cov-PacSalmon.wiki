@@ -6,7 +6,7 @@
 
 * Plot the time series of interest in R, exploring various options for smoothing and rescaling
 * Use the [ts2persp()](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert a single time series into a surface plot with a base to stand on.
-* Use the [](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert the plot into an *.stl file. *Note:* this function is modified from [this original version](http://drianwalker.com/r2stl.r), which has since evolved into a [CRAN package](https://cran.r-project.org/web/packages/r2stl/index.html).
+* Use the [](https://raw.githubusercontent.com/SOLV-Code/FigRs/master/3D%20Prints/Time%20Series/FUNCTION_r2stlMOD.R) custom function to convert the surface plot into an *.stl file. *Note:* this function is modified from [this original version](http://drianwalker.com/r2stl.r), which has since evolved into a [CRAN package](https://cran.r-project.org/web/packages/r2stl/index.html).
 
 
 [This script](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/blob/main/CODE/5_Create_3D_Prints.R) loads the required functions and creates a few stl files. 
