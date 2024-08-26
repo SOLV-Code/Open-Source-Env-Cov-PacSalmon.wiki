@@ -8,8 +8,8 @@ The same technique can help us think through the thicket of potential covariates
 
 Try to use simple, natural language to answer questions like:
 
-* *Why did did this analysis include PDO as an ocean conditions covariate in you salmon model, rather than one of the other large-scale indices like ONI or NPGO?*
-* *For the PDO covariate, why did this analysis focus on anomalies over the winter before juveniles migrate into the ocean?*
+* *Why did did this analysis include PDO as an ocean conditions covariate, rather than one of the other large-scale indices like ONI or NPGO?*
+* *For the PDO covariate, why did this analysis focus on mean monthly anomalies over the winter before juveniles migrate into the ocean, rather than some other summary statistic?*
 
 
 ## How is *PSEC* encouraging this approach?
