@@ -17,8 +17,9 @@ Even the most polished plots are still limited to page or screen. Interactive to
 
 ## Step 2: Check and polish up the surface object
 
+* Check your stl file using an stl viewer: [ViewSTL](https://www.viewstl.com/) is browser-based and you can just drop in your file.). 
 
-* Check your stl file using an stl viewer (e.g. [ViewSTL](https://www.viewstl.com/)).
+
 
 * (Optional) Import the shapefile into [Blender](https://www.blender.org/) to polish up the design 
 (e.g. add text and hollow out the base to reduce the cost of the 3D print).  Note that Blender is extremely powerful and 
@@ -35,3 +36,13 @@ Start with their [First Steps Tutorial](https://www.blender.org/support/tutorial
 ## Step 3: Send it to a 3D Printer
 
 ![3dprints_cropped](https://github.com/user-attachments/assets/3be6fb3d-3831-4d39-b9e4-7f7d3689fa58)
+
+
+
+
+
+
+# Blender Tips & Shortcuts
+
+
+https://raw.githubusercontent.com/nachazo/blender-cheat-sheet/main/blender-cheat-sheet.png
