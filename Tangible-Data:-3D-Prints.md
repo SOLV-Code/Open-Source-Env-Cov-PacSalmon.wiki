@@ -25,18 +25,17 @@ has a very steep learning curve, but to do a little polishing of the 3D print yo
 
 The modifications you need to make to your stl file will depend on the specific materials and printer you are working with:
 
-* Printers that use laser to melt the shape out of plastic powder can create much finer surface details, such as small text. These laser-based prints can also be hollow, and hollowing them out reduces the cost (less material used).
-* Printers that build the object using layers of melted plastic (like squeezing a tube of toothpaste) need larger text and a solid base.
+* *Powder&Laser*: Printers that use laser to melt the shape out of plastic powder can create much finer surface details, such as small text. These laser-based prints can also be hollow, and hollowing them out reduces the cost (less material used).
+* *Filaments*: Printers that build the object using layers of melted plastic (like squeezing a tube of toothpaste) need larger text and a solid base.
 
 ![BlenderScreenshot](https://github.com/user-attachments/assets/1c4a4710-c344-4d5a-9450-f0ec7683fe22)
 
 
+### Step 3: Find a 3D Printing service to work with
 
-### Step 3: Send it to a 3D Printer
+* There are many online services for 3D printing (e.g., [CraftCloud](https://craftcloud3d.com/),[ProtoLabs](https://www.protolabs.com/), [Xometry](https://www.xometry.com/)). These have a wide variety of printing technology and materials to choose from. If you want prints with fine detail, you'll likely need one of the laser-based options these services provide. The downside is that these may have substantial turn-around time (weeks to months), which can add up when you are fixing a design by printing prototypes. Shipping charges and customs fees can also add up quickly when you are only doing a few prints.
 
-
-
-* Send your object to a 3D  printing service (e.g. [Shapeways](https://www.shapeways.com/)).
+* Local 3D print shops are starting to pop up in more locations. If there is one in your area, you can avoid the time-delay and costs of shipping, plus they'll provide much more help with fixing up your 3D objects. The downside is that selection of printing technology and materials will be more limited than the large online services. The prints below were done by [3dSmith in Vancouver](https://www.3dsmith.ca/).
 
 ![3dprints_cropped](https://github.com/user-attachments/assets/3be6fb3d-3831-4d39-b9e4-7f7d3689fa58)
 
@@ -47,5 +46,6 @@ The modifications you need to make to your stl file will depend on the specific 
 
 # Blender Tips & Shortcuts
 
+*To be included*
 
 https://raw.githubusercontent.com/nachazo/blender-cheat-sheet/main/blender-cheat-sheet.png
