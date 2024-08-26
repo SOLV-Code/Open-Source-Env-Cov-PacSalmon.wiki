@@ -1,5 +1,6 @@
 ## Purpose
 
+Even the most polished plots are still limited to page or screen. Interactive tools like Shiny Apps allow us to get closer to the data and look at it in different ways, but turning data series into tangible, physical objects can encourage even more active engagement. With the increasing accessibility of 3D printing this is becoming feasible on a small scale, and you can use R for the first step.
 
 
 ## Step 1: Use R to generate an *.stl file
