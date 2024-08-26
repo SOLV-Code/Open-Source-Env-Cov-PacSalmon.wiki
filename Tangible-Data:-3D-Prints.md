@@ -19,7 +19,7 @@ Even the most polished plots are still limited to page or screen. Interactive to
 
 * Check your stl file using an stl viewer: [ViewSTL](https://www.viewstl.com/) is browser-based and you can just drop in your file.). 
 * Import your stl into an stl editor to polish up the design. We use [Blender](https://www.blender.org/)Note that Blender is extremely powerful and 
-has a very steep learning curve, but to do a little polishing of the 3D print you only need a few basic functions. 
+has a very steep learning curve, but to do a little polishing of the 3D print you only need a [few basic functions](https://github.com/SOLV-Code/Open-Source-Env-Cov-PacSalmon/wiki/Tangible-Data:-3D-Prints#blender-tips--shortcuts). 
 
 
 
