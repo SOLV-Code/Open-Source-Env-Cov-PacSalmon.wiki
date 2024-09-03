@@ -1,6 +1,9 @@
+![Duck_Image](https://github.com/user-attachments/assets/a414e16d-63b1-4a64-bebd-244c6cf796b3)
+
 ## Concept
 
 The *Rubber Duck Technique* is a problem solving trick used in software development: Try to explain your code problem out loud to the rubber duck, and along the way you can catch flaws in your logic. The underlying idea is to use some device that forces you to convert technical details into simple, natural language, which changes how you think about the problem. For this technique to work, it doesn't matter whether you explain it to a rubber duck, or a cat, or just somebody who's not an expert in the same specialized field.
+
 
 ## Why is this relevant to environmental covariates for salmon models?
 
